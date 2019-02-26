@@ -3,7 +3,7 @@
 | **column name**     | **data type**  | **details**                               |
 |-----------------|------------|-------------------------------------------|
 |`id`|integer|not null, primary key|
-| `screen_name`        | string     | not null, indexed, unique            |
+| `screen_name`        | string     | not null, indexed |
 |`email`|string|not null, indexed, unique|
 |`full_name`|string|optional|
 | `password_digest` | string     | not null          |
