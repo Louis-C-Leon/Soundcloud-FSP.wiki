@@ -8,8 +8,9 @@
 ### API Routes
 #### `users`
   * `GET /api/users` - returns relevant users
-  * `GET /api/users/:id` - returns data for a single user
   * `POST /api/users` - signs up a new user
+  * `GET /api/users/:id` - returns data for a single user
+  * `PATCH /api/users/:id` - edits a user's information
 
 ### `songs`
   * `GET /api/songs` - returns relevant songs
