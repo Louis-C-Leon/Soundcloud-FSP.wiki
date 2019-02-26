@@ -11,6 +11,7 @@
   * `POST /api/users` - signs up a new user
   * `GET /api/users/:id` - returns data for a single user
   * `PATCH /api/users/:id` - edits a user's information
+  * `DELETE /api/users/:id` - deletes a user's account
 
 ### `songs`
   * `GET /api/songs` - returns relevant songs
