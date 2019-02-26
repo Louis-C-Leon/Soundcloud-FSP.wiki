@@ -21,4 +21,4 @@
   1. Users can create/edit their screen name, full name, location, and profile picture. All of these are optional, and a default profile picture will be assigned if the user doesn't use one.
   2. Users can create, edit, and delete an optional description and background photo that will appear on their page.
   3. Users can "repost" songs, which will appear on their user page
-  4. **stretch goal** Users can follow other users. Following and followed users will be displayed on the user page
+  4. **stretch goal** __Users can follow other users. Following and followed users will be displayed on the user page__
