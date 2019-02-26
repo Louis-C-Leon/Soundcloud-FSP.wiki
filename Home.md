@@ -1,6 +1,6 @@
 Welcome to the SoundCrowd wiki!
 
-## SoundCloud Clone Design Docs
+## SoundCrowd
 [SoundCrowd Live!](http://www.zombo.com/)
 
 * [Sample Redux State](https://github.com/Louis-C-Leon/Soundcloud-FSP/wiki/sample-state)
