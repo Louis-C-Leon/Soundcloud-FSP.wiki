@@ -9,7 +9,8 @@
 | `password_digest` | string     | not null          |
 | `session_token`   | string     | not null, indexed, unique  |
 
-* index on `username, unique: true`
+* index on `email, unique: true`
+* index on `screen_name`
 * index on `session_token, unique: true`
 
 ## Songs
