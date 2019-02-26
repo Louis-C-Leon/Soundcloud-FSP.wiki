@@ -23,4 +23,4 @@
   * `POST /api/songs/:song_id/comments` - creates a new comment on a song
   * `DELETE /api/songs/:song_id/comments/:id` - deletes a comment
   * `PATCH /api/songs/:song_id/comments/:id` - edits/updates a comment
-  * `GET /api/users/:user_id` - returns data about a specified user's comments
+  * `GET /api/users/:user_id/comments` - returns data about a specified user's comments
